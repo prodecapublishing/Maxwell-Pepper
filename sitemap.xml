@@ -206,6 +206,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.prodecapublishing.com/practice/fs-ps-surveying/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.prodecapublishing.com/practice/series-66/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
