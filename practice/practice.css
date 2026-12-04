@@ -79,7 +79,7 @@
 }
 .next-grid a:hover { border-color: var(--gold); }
 .book-box { grid-template-columns: 140px 1fr; align-items: center; }
-.book-box img { width: 140px; border-radius: var(--radius-sm); box-shadow: var(--shadow-md); }
+.book-box img { width: 140px; height: auto; border-radius: var(--radius-sm); box-shadow: var(--shadow-md); }
 .disclosure { font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; }
 @media (max-width: 600px) { .book-box { grid-template-columns: 1fr; } }
 @media print {
