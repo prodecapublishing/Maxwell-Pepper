@@ -88,3 +88,31 @@
   .print-sheet { position: absolute; left: 0; top: 0; width: 100%; background: white; border: none; box-shadow: none; }
   nav, footer, .no-print { display: none !important; }
 }
+
+/* Scored quiz (practice/quiz.js). */
+.quiz-status {
+  position: sticky; top: 84px; z-index: 5;
+  background: var(--gold-pale); border: 1px solid var(--beige-dark);
+  border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 14px;
+  font-weight: 600; font-size: 0.92rem; color: var(--charcoal);
+}
+.q.quiz-ready summary { cursor: default; }
+.q.quiz-ready summary::before { content: ""; }
+.q.quiz-ready .choices { padding-left: 0; }
+.q.quiz-ready .choices li { list-style: none; margin: 6px 0; }
+.choice-btn {
+  width: 100%; text-align: left; font: inherit; color: var(--text-body);
+  background: white; border: 1px solid var(--beige-mid); border-radius: var(--radius-sm);
+  padding: 10px 14px; cursor: pointer;
+}
+.choice-btn:hover:not(:disabled) { border-color: var(--gold); }
+.choice-btn:disabled { cursor: default; }
+.choices li.is-right .choice-btn { border-color: #2e7d4f; background: #eaf6ee; }
+.choices li.is-wrong .choice-btn { border-color: #b3412f; background: #fbecea; }
+.q.got-right { border-left: 4px solid #2e7d4f; }
+.q.got-wrong { border-left: 4px solid #b3412f; }
+.quiz-result {
+  background: white; border: 2px solid var(--gold); border-radius: var(--radius-md);
+  padding: 22px 24px; margin: 24px 0 36px; box-shadow: var(--shadow-sm);
+}
+.quiz-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
