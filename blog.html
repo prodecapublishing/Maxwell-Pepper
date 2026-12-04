@@ -44,29 +44,47 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 </head>
-<body>
+<body class="page-site">
 
 <nav id="navbar">
-  <div class="container">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">
-        <span class="nav-logo-name">Maxwell Pepper</span>
-        <span class="nav-logo-sub">Books &amp; Publishing</span>
-      </a>
-      <div class="nav-links">
-        <a href="practice/">Free practice tests</a>
-        <a href="index.html">Home</a><a href="books.html">Books</a><a href="certifications.html">Certifications</a>
-        <a href="finance.html">Finance</a><a href="fiction.html">Fiction</a><a href="blog.html" class="active">Blog</a>
-        <a href="shop.html">Shop</a><a href="about.html">About</a>
-      </div>
-      <div class="nav-cta">
-        <a href="books.html" class="btn btn-primary btn-sm">Browse Books</a>
-        <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
-      </div>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-name">Maxwell Pepper</span>
+      <span class="nav-logo-sub">Books &amp; Publishing</span>
+    </a>
+    <div class="nav-links">
+      <a href="practice/">Free practice tests</a>
+      <a href="books.html">All books</a>
+      <a href="blog.html">Study tips</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#books">Books</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#why">Why Story-Driven</a>
+      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
+    </div>
+    <div class="nav-cta">
+      <a href="books.html" class="nav-btn">Browse Books</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close" aria-label="Close">✕</button>
+  <a href="practice/">Free practice tests</a>
+  <a href="books.html">All books</a>
+  <a href="blog.html">Study tips</a>
+  <a href="about.html">About</a>
+  <a href="shop.html">Shop</a>
+  <a href="index.html#books">Books</a>
+  <a href="index.html#categories">Categories</a>
+  <a href="index.html#why">Why Story-Driven</a>
+  <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
+</div>
 <div class="mobile-menu" id="mobile-menu">
   <button class="mobile-menu-close" id="mobile-close">✕</button>
   <a href="practice/">Free practice tests</a>
@@ -292,21 +310,71 @@
 </section>
 
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="nav-logo"><span class="nav-logo-name">Maxwell Pepper</span><span class="nav-logo-sub" style="color:var(--gold-light);">Books &amp; Publishing</span></div>
-        <p>Practical, story-driven books designed to help everyday people succeed.</p>
-        <div class="social-links" style="margin-top:20px;"><a href="#">📚</a><a href="#">𝕏</a><a href="#">📷</a><a href="#">▶</a></div>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-heading">On this site</p>
+      <div class="footer-links">
+        <a href="books.html">Maxwell Pepper books</a>
+        <a href="practice/">Free practice tests</a>
+        <a href="blog.html">Study tips</a>
+        <a href="certifications.html">Certification study guides</a>
+        <a href="finance.html">Income investing books</a>
+        <a href="fiction.html">Adventure fiction</a>
+        <a href="about.html">Maxwell Pepper</a>
+        <a href="shop.html">Maxwell Pepper shop</a>
       </div>
-      <div class="footer-col"><p class="footer-heading">Books</p><a href="practice/">Free practice tests</a><a href="certifications.html">Certifications</a><a href="finance.html">Finance</a><a href="fiction.html">Fiction</a><a href="books.html">All Books</a></div>
-      <div class="footer-col"><p class="footer-heading">Resources</p><a href="blog.html">Blog</a><a href="certifications.html">Study Guides</a><a href="about.html">About Maxwell</a><a href="shop.html">Shop</a></div>
-      <div class="footer-col"><p class="footer-heading">Connect</p><a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank">Amazon Author Page</a><a href="mailto:hello@prodecapublishing.com">Contact</a><a href="#">Newsletter</a></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2025 Maxwell Pepper Books. All rights reserved.</span>
-      <span style="color:rgba(255,255,255,.35);">Designed to inspire. Built to last.</span>
+    <div class="footer-brand">
+      <div class="footer-brand-name">Maxwell Pepper</div>
+      <div class="footer-brand-sub">Books &amp; Publishing</div>
+      <p>Story-driven books for everyday people who want to pass exams, build wealth, and think bigger.</p>
     </div>
+    <div>
+            <p class="footer-heading">Certifications</p>
+      <div class="footer-links">
+        <a href="practice/">Free practice tests</a><a href="https://www.amazon.com/dp/B0HLZVS492" target="_blank">Backflow Tester</a>
+        <a href="https://www.amazon.com/dp/B0HH9BC87F" target="_blank">Pool/Spa Operator</a>
+        <a href="https://www.amazon.com/dp/B0HT44R5NK" target="_blank">Shear Line</a>
+        <a href="https://www.amazon.com/dp/B0GX2VKG2X" target="_blank">ISA Arborist</a>
+        <a href="https://www.amazon.com/dp/B0FD8LSJNB" target="_blank">FAA Part 107</a>
+        <a href="https://www.amazon.com/dp/B0FHHG1PHF" target="_blank">AWS Cloud Practitioner</a>
+        <a href="https://www.amazon.com/dp/B0DSH69FS3" target="_blank">Series 65</a>
+        <a href="https://www.amazon.com/dp/B0H5CLSVP8" target="_blank">Series 66</a>
+        <a href="https://www.amazon.com/dp/B0GX1WYMMZ" target="_blank">FE Civil</a>
+        <a href="https://www.amazon.com/dp/B0HGR2YFG4" target="_blank">PE Mechanical</a>
+        <a href="https://www.amazon.com/dp/B0FG32RYDY" target="_blank">FS-PS Exam Prep</a>
+        <a href="https://www.amazon.com/dp/B0GX2YVJLJ" target="_blank">Cicerone</a>
+        <a href="https://www.amazon.com/dp/B0HLV97MV8" target="_blank">Applied Jewelry</a>
+        <a href="https://www.amazon.com/dp/B0HGYVXCQJ" target="_blank">EPA 608</a>
+        <a href="https://www.amazon.com/dp/B0HGZNM4DG" target="_blank">Pesticide Applicator</a>
+        <a href="https://www.amazon.com/dp/B0HJ35TK9P" target="_blank">Notary Public</a>
+        <a href="https://www.amazon.com/dp/B0DY7K3879" target="_blank">ACT Vocabulary</a>
+        <a href="https://www.amazon.com/dp/B0FLWH4DY4" target="_blank">ParaPro</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-heading">Finance &amp; More</p>
+      <div class="footer-links">
+        <a href="https://www.amazon.com/dp/B0GHG3F4M9" target="_blank">The Market Doesn't Owe You</a>
+        <a href="https://www.amazon.com/dp/B0FXGD83TW" target="_blank">Wall Street's Apprentice</a>
+        <a href="https://www.amazon.com/dp/B0F6LHDNVX" target="_blank">The Escape Plan</a>
+        <a href="https://www.amazon.com/dp/B0FHDSSN6V" target="_blank">Ham Radio License Guide</a>
+        <a href="https://www.amazon.com/dp/B0FLB2L2DZ" target="_blank">Mold Odor Removal Guide</a>
+        <a href="https://www.amazon.com/dp/B0HNF1LB8D" target="_blank">Highland Cow &amp; Friends</a>
+        <a href="https://www.amazon.com/dp/B0F67F3KY4" target="_blank">Wolric</a>
+        <a href="https://www.amazon.com/dp/B0HL6DMPHN" target="_blank">Dead Freight</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-heading">Connect</p>
+      <div class="footer-links">
+        <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank">Amazon Author Page</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Maxwell Pepper Books. All rights reserved.</span>
+    <span>Built to inspire. Written to last.</span>
   </div>
 </footer>
 

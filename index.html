@@ -8,179 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --cream:#FAF7F2;
-  --beige:#F0E8DC;
-  --gold:#B8924A;
-  --gold-light:#D4A85C;
-  --charcoal:#1E2A32;
-  --slate:#3D4F5C;
-  --text:#2C3A45;
-  --muted:#6B7B86;
-  --white:#FFFFFF;
-  --radius:12px;
-  --shadow:0 4px 24px rgba(30,42,50,.10);
-  --shadow-lg:0 12px 48px rgba(30,42,50,.16);
-}
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
-
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 24px;transition:all .3s ease;background:transparent}
-nav.scrolled{background:rgba(250,247,242,.95);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(0,0,0,.08)}
-.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px}
-.nav-logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
-.nav-logo-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:700;color:var(--charcoal);letter-spacing:.02em}
-.nav-logo-sub{font-size:.65rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:2px}
-.nav-links{display:flex;gap:28px}
-.nav-links a{text-decoration:none;font-size:.88rem;font-weight:500;color:var(--slate);letter-spacing:.02em;transition:color .2s}
-.nav-links a:hover{color:var(--gold)}
-.nav-cta{display:flex;align-items:center;gap:12px}
-.nav-btn{display:inline-flex;align-items:center;gap:6px;background:var(--charcoal);color:white;text-decoration:none;padding:10px 20px;border-radius:8px;font-size:.82rem;font-weight:600;letter-spacing:.04em;transition:background .2s}
-.nav-btn:hover{background:var(--gold)}
-.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
-.hamburger span{display:block;width:24px;height:2px;background:var(--charcoal);transition:all .3s;border-radius:2px}
-.mobile-menu{display:none;position:fixed;inset:0;background:var(--cream);z-index:200;flex-direction:column;align-items:center;justify-content:center;gap:32px}
-.mobile-menu.open{display:flex}
-.mobile-menu a{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;color:var(--charcoal);text-decoration:none}
-.mobile-menu a:hover{color:var(--gold)}
-.mobile-close{position:absolute;top:24px;right:24px;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--charcoal)}
-@media(max-width:768px){.nav-links{display:none}.hamburger{display:flex}}
-
-/* ── HERO ── */
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(160deg,var(--charcoal) 0%,#2A3A45 55%,#3D4F5C 100%)}
-.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1' fill='rgba(184,146,74,.15)'/%3E%3C/svg%3E");opacity:.5}
-.hero-inner{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:120px 24px 80px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(184,146,74,.15);border:1px solid rgba(184,146,74,.3);color:var(--gold-light);padding:6px 14px;border-radius:100px;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:24px}
-.hero-eyebrow::before{content:'';width:6px;height:6px;background:var(--gold);border-radius:50%;flex-shrink:0}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,5vw,4.2rem);font-weight:700;color:white;line-height:1.1;margin-bottom:24px}
-.hero h1 em{font-style:italic;color:var(--gold-light)}
-.hero-sub{font-size:1.1rem;color:rgba(255,255,255,.7);max-width:480px;margin-bottom:40px;line-height:1.7}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:white;text-decoration:none;padding:14px 28px;border-radius:10px;font-weight:600;font-size:.9rem;letter-spacing:.02em;transition:all .2s;box-shadow:0 4px 20px rgba(184,146,74,.4)}
-.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 30px rgba(184,146,74,.5)}
-.btn-ghost{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);color:white;text-decoration:none;padding:14px 28px;border-radius:10px;font-weight:500;font-size:.9rem;border:1px solid rgba(255,255,255,.2);transition:all .2s}
-.btn-ghost:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
-.hero-stats{display:flex;gap:32px;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.1)}
-.hero-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:white;line-height:1}
-.hero-stat-label{font-size:.75rem;color:rgba(255,255,255,.5);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
-.hero-books{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.hero-book{border-radius:12px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.4);transition:transform .3s}
-.hero-book:nth-child(2){transform:translateY(24px)}
-.hero-book:nth-child(3){transform:translateY(-12px)}
-.hero-book:nth-child(4){transform:translateY(12px)}
-.hero-book:hover{transform:translateY(-6px) !important;box-shadow:0 24px 60px rgba(0,0,0,.5)}
-.hero-book img{width:100%;height:auto;display:block;aspect-ratio:2/3;object-fit:cover}
-@media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:48px;text-align:center}.hero-sub{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.hero-stats{justify-content:center}.hero-books{grid-template-columns:repeat(4,1fr);max-width:480px;margin:0 auto}.hero-book,.hero-book:nth-child(2),.hero-book:nth-child(3),.hero-book:nth-child(4){transform:none}}
-
-/* ── SECTION SHARED ── */
-section{padding:100px 24px}
-.container{max-width:1200px;margin:0 auto}
-.section-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(184,146,74,.1);border:1px solid rgba(184,146,74,.25);color:var(--gold);padding:5px 14px;border-radius:100px;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
-.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:700;color:var(--charcoal);line-height:1.15;margin-bottom:16px}
-.gold-rule{width:48px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:20px}
-.section-desc{font-size:1.05rem;color:var(--muted);max-width:600px;line-height:1.7;margin-bottom:48px}
-.section-header-flex{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:48px;flex-wrap:wrap}
-.see-all{font-size:.85rem;font-weight:600;color:var(--gold);text-decoration:none;display:flex;align-items:center;gap:4px;white-space:nowrap}
-.see-all:hover{color:var(--charcoal)}
-
-/* ── MARQUEE ── */
-.marquee-wrap{background:var(--charcoal);padding:18px 0;overflow:hidden}
-.marquee-track{display:flex;gap:48px;animation:marquee 30s linear infinite;width:max-content}
-.marquee-track span{color:rgba(255,255,255,.5);font-size:.8rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
-.marquee-track span.gold{color:var(--gold);font-weight:700}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* ── FILTER BAR ── */
-.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
-.filter-btn{background:transparent;border:1.5px solid var(--beige);color:var(--muted);padding:8px 18px;border-radius:100px;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif}
-.filter-btn:hover{border-color:var(--gold);color:var(--gold)}
-.filter-btn.active{background:var(--charcoal);border-color:var(--charcoal);color:white}
-.search-wrap{position:relative;margin-left:auto}
-.search-wrap input{border:1.5px solid var(--beige);background:white;padding:8px 14px 8px 36px;border-radius:100px;font-size:.82rem;font-family:'DM Sans',sans-serif;color:var(--text);width:220px;outline:none;transition:border-color .2s}
-.search-wrap input:focus{border-color:var(--gold)}
-.search-wrap::before{content:'🔍';position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:.75rem;pointer-events:none}
-
-/* ── BOOK GRID ── */
-.books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px}
-.book-card{background:white;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:all .3s;display:flex;flex-direction:column}
-.book-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
-.book-card.hidden{display:none}
-.cover-link{display:block;text-decoration:none}
-.cover-wrap{position:relative;aspect-ratio:2/3;overflow:hidden;background:var(--beige)}
-.cover-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.book-card:hover .cover-wrap img{transform:scale(1.04)}
-.badge{position:absolute;top:12px;left:12px;background:var(--gold);color:white;font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:100px}
-.card-body{padding:20px;flex:1;display:flex;flex-direction:column;gap:8px}
-.cat-pill{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
-.card-body h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--charcoal);line-height:1.25}
-.card-body .sub{font-size:.75rem;color:var(--muted);line-height:1.4}
-.card-body .desc{font-size:.83rem;color:var(--text);line-height:1.55;flex:1;margin-top:4px}
-.btn-amazon{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--charcoal);color:white;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:.8rem;font-weight:600;letter-spacing:.03em;transition:all .2s;margin-top:auto}
-.btn-amazon:hover{background:var(--gold);transform:translateY(-1px)}
-
-/* ── WHY SECTION ── */
-.why-section{background:var(--charcoal)}
-.why-section .section-title{color:white}
-.why-section .section-desc{color:rgba(255,255,255,.6)}
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.why-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:36px 28px}
-.why-icon{font-size:2.5rem;margin-bottom:20px}
-.why-card h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;color:white;margin-bottom:10px}
-.why-card p{font-size:.9rem;color:rgba(255,255,255,.55);line-height:1.65}
-@media(max-width:768px){.why-grid{grid-template-columns:1fr}}
-
-/* ── CATEGORIES ── */
-.cats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.cat-card{background:white;border-radius:16px;padding:32px 24px;text-align:center;box-shadow:var(--shadow);transition:all .3s;text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:12px}
-.cat-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
-.cat-card .icon{font-size:2.5rem}
-.cat-card h3{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;color:var(--charcoal)}
-.cat-card p{font-size:.82rem;color:var(--muted);line-height:1.55}
-.cat-card .arrow{font-size:.8rem;font-weight:700;color:var(--gold);margin-top:auto;display:flex;align-items:center;gap:4px}
-@media(max-width:900px){.cats-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:500px){.cats-grid{grid-template-columns:1fr}}
-
-/* ── AMAZON AUTHOR CTA ── */
-.author-cta{background:linear-gradient(135deg,#1A2A35 0%,#2A3A48 100%);border-radius:24px;padding:64px 48px;text-align:center;position:relative;overflow:hidden}
-.author-cta::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;background:radial-gradient(circle,rgba(184,146,74,.2),transparent 70%)}
-.author-cta h2{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:700;color:white;margin-bottom:16px}
-.author-cta p{color:rgba(255,255,255,.6);font-size:1.05rem;max-width:480px;margin:0 auto 36px}
-.btn-amazon-lg{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:white;text-decoration:none;padding:16px 36px;border-radius:12px;font-weight:700;font-size:1rem;letter-spacing:.03em;transition:all .25s;box-shadow:0 6px 24px rgba(184,146,74,.4)}
-.btn-amazon-lg:hover{background:var(--gold-light);transform:translateY(-3px);box-shadow:0 12px 36px rgba(184,146,74,.5)}
-.btn-amazon-lg::before{content:'📦';font-size:1.1rem}
-
-/* ── FOOTER ── */
-footer{background:var(--charcoal);padding:64px 24px 32px}
-.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.08)}
-.footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:white;margin-bottom:4px}
-.footer-brand-sub{font-size:.7rem;color:var(--gold-light);letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
-.footer-brand p{font-size:.85rem;color:rgba(255,255,255,.45);line-height:1.65;max-width:260px}
-footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:16px}
-.footer-links{display:flex;flex-direction:column;gap:10px}
-.footer-links a{font-size:.85rem;color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s}
-.footer-links a:hover{color:var(--gold-light)}
-.footer-bottom{max-width:1200px;margin:0 auto;padding-top:28px;display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:rgba(255,255,255,.25)}
-@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
-@media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
-
-/* ── ANIMATIONS ── */
-.fade-up{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
-.fade-up.visible{opacity:1;transform:translateY(0)}
-.stagger-1{transition-delay:.1s}.stagger-2{transition-delay:.2s}.stagger-3{transition-delay:.3s}.stagger-4{transition-delay:.4s}
-
-/* ── RESPONSIVE ── */
-@media(max-width:768px){
-  section{padding:72px 20px}
-  .books-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
-  .section-header-flex{flex-direction:column;align-items:flex-start}
-  .author-cta{padding:44px 28px}
-  .author-cta h2{font-size:1.8rem}
-  .footer-bottom{flex-direction:column;gap:8px;text-align:center}
-}
-</style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -222,36 +49,46 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
   ]
 }
 </script>
+<link rel="stylesheet" href="style.css"/>
 </head>
-<body>
+<body class="page-home">
 
 <!-- NAV -->
 <nav id="navbar">
   <div class="nav-inner">
-    <a href="#" class="nav-logo">
+    <a href="index.html" class="nav-logo">
       <span class="nav-logo-name">Maxwell Pepper</span>
       <span class="nav-logo-sub">Books &amp; Publishing</span>
     </a>
     <div class="nav-links">
-        <a href="practice/">Free practice tests</a>
+      <a href="practice/">Free practice tests</a>
       <a href="books.html">All books</a>
       <a href="blog.html">Study tips</a>
       <a href="about.html">About</a>
       <a href="shop.html">Shop</a>
-      <a href="#books">Books</a>
-      <a href="#categories">Categories</a>
-      <a href="#why">Why Story-Driven</a>
-      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank">Amazon</a>
+      <a href="index.html#books">Books</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#why">Why Story-Driven</a>
+      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
     </div>
     <div class="nav-cta">
-      <a href="#books" class="nav-btn">Browse Books</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="books.html" class="nav-btn">Browse Books</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
-
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close" aria-label="Close">✕</button>
+  <a href="practice/">Free practice tests</a>
+  <a href="books.html">All books</a>
+  <a href="blog.html">Study tips</a>
+  <a href="about.html">About</a>
+  <a href="shop.html">Shop</a>
+  <a href="index.html#books">Books</a>
+  <a href="index.html#categories">Categories</a>
+  <a href="index.html#why">Why Story-Driven</a>
+  <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
+</div>
 <div class="mobile-menu" id="mobile-menu">
   <button class="mobile-close" id="mobile-close">✕</button>
   <a href="practice/">Free practice tests</a>
@@ -292,10 +129,10 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
       </div>
     </div>
     <div class="hero-books fade-up">
-      <div class="hero-book"><img src="images/cover-series-65.jpg" alt="Series 65 Prep Guide" width="943" height="1500" loading="eager"></div>
-      <div class="hero-book"><img src="images/cover-wolric.jpg" alt="Wolric" width="943" height="1500" loading="eager"></div>
-      <div class="hero-book"><img src="images/cover-aws.jpg" alt="AWS Cloud Practitioner" width="943" height="1500" loading="eager"></div>
-      <div class="hero-book"><img src="images/the-market-doesnt-owe-you-cover.jpg" alt="The Market Doesn't Owe You" width="943" height="1500" loading="eager"></div>
+      <div class="hero-book"><img src="images/cover-series-65.jpg" alt="Series 65 Prep Guide" width="943" height="1500"></div>
+      <div class="hero-book"><img src="images/cover-wolric.jpg" alt="Wolric" width="943" height="1500"></div>
+      <div class="hero-book"><img src="images/cover-aws.jpg" alt="AWS Cloud Practitioner" width="943" height="1500"></div>
+      <div class="hero-book"><img src="images/the-market-doesnt-owe-you-cover.jpg" alt="The Market Doesn't Owe You" width="943" height="1500"></div>
     </div>
   </div>
 </section>
@@ -468,7 +305,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0GX2VKG2X" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-isa-arborist.jpg" alt="ISA Certified Arborist Exam Prep" width="943" height="1500" loading="lazy">
+          <img src="images/cover-isa-arborist.jpg" alt="ISA Certified Arborist Exam Prep" loading="lazy" width="943" height="1500">
           <span class="badge">Best Seller</span>
         </div>
       </a>
@@ -485,7 +322,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0FD8LSJNB" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/faa-part-107-study-guide-cover.jpg" alt="FAA Part 107 Remote Pilot Study Guide" width="1000" height="1499" loading="lazy">
+          <img src="images/faa-part-107-study-guide-cover.jpg" alt="FAA Part 107 Remote Pilot Study Guide" loading="lazy" width="1000" height="1499">
           
         </div>
       </a>
@@ -503,7 +340,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0FHHG1PHF" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-aws.jpg" alt="AWS Cloud Practitioner (CLF-C02)" width="943" height="1500" loading="lazy">
+          <img src="images/cover-aws.jpg" alt="AWS Cloud Practitioner (CLF-C02)" loading="lazy" width="943" height="1500">
           <span class="badge">2025 Edition</span>
         </div>
       </a>
@@ -520,7 +357,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0DSH69FS3" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-series-65.jpg" alt="Series 65 Prep: An Entertaining Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-series-65.jpg" alt="Series 65 Prep: An Entertaining Guide" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -555,7 +392,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0GX1WYMMZ" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-fe-civil.jpg" alt="FE Civil Exam Prep: A Story-Driven Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-fe-civil.jpg" alt="FE Civil Exam Prep: A Story-Driven Guide" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -588,7 +425,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0FG32RYDY" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/fs-ps-surveying-exam-cover.jpg" alt="FS-PS Exam Prep" width="943" height="1500" loading="lazy">
+          <img src="images/fs-ps-surveying-exam-cover.jpg" alt="FS-PS Exam Prep" loading="lazy" width="943" height="1500">
           <span class="badge">2025</span>
         </div>
       </a>
@@ -606,7 +443,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0GX2YVJLJ" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-cicerone.jpg" alt="Cicerone Exam Prep: The Brewer's Odyssey" width="943" height="1500" loading="lazy">
+          <img src="images/cover-cicerone.jpg" alt="Cicerone Exam Prep: The Brewer's Odyssey" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -687,7 +524,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0DY7K3879" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-act-vocabulary.jpg" alt="ACT Vocabulary: The Cipher Conspiracy" width="943" height="1500" loading="lazy">
+          <img src="images/cover-act-vocabulary.jpg" alt="ACT Vocabulary: The Cipher Conspiracy" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -704,7 +541,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="certifications">
       <a href="https://www.amazon.com/dp/B0FLWH4DY4" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-parapro.jpg" alt="ParaPro Assessment Study Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-parapro.jpg" alt="ParaPro Assessment Study Guide" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -721,7 +558,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="hobby">
       <a href="https://www.amazon.com/dp/B0FHDSSN6V" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-ham-radio.jpg" alt="Ham Radio License Study Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-ham-radio.jpg" alt="Ham Radio License Study Guide" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -738,7 +575,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="hobby">
       <a href="https://www.amazon.com/dp/B0FLB2L2DZ" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/mold-odor-removal-guide-cover.jpg" alt="The Mold Odor Removal Guide" width="943" height="1500" loading="lazy">
+          <img src="images/mold-odor-removal-guide-cover.jpg" alt="The Mold Odor Removal Guide" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -771,7 +608,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="finance">
       <a href="https://www.amazon.com/dp/B0GHG3F4M9" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/the-market-doesnt-owe-you-cover.jpg" alt="The Market Doesn't Owe You" width="943" height="1500" loading="lazy">
+          <img src="images/the-market-doesnt-owe-you-cover.jpg" alt="The Market Doesn't Owe You" loading="lazy" width="943" height="1500">
           <span class="badge">Best Seller</span>
         </div>
       </a>
@@ -788,7 +625,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="finance">
       <a href="https://www.amazon.com/dp/B0FXGD83TW" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-wall-street-apprentice.jpg" alt="Wall Street's Apprentice" width="943" height="1500" loading="lazy">
+          <img src="images/cover-wall-street-apprentice.jpg" alt="Wall Street's Apprentice" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -805,7 +642,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="finance">
       <a href="https://www.amazon.com/dp/B0F6LHDNVX" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-escape-plan.jpg" alt="The Escape Plan" width="943" height="1500" loading="lazy">
+          <img src="images/cover-escape-plan.jpg" alt="The Escape Plan" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -822,7 +659,7 @@ footer h4{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:u
 <div class="book-card" data-cat="fiction">
       <a href="https://www.amazon.com/dp/B0F67F3KY4" target="_blank" class="cover-link">
         <div class="cover-wrap">
-          <img src="images/cover-wolric.jpg" alt="Wolric: Overcome Worry" width="943" height="1500" loading="lazy">
+          <img src="images/cover-wolric.jpg" alt="Wolric: Overcome Worry" loading="lazy" width="943" height="1500">
           
         </div>
       </a>
@@ -1014,5 +851,6 @@ setTimeout(() => {
   document.querySelector('.hero-books').style.transform = 'translateY(0)';
 }, 300);
 </script>
+<script src="script.js"></script>
 </body>
 </html>

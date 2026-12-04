@@ -44,35 +44,47 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 </head>
-<body>
+<body class="page-site">
 
 <nav id="navbar">
-  <div class="container">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">
-        <span class="nav-logo-name">Maxwell Pepper</span>
-        <span class="nav-logo-sub">Books &amp; Publishing</span>
-      </a>
-      <div class="nav-links">
-        <a href="practice/">Free practice tests</a>
-        <a href="index.html">Home</a>
-        <a href="books.html" class="active">Books</a>
-        <a href="certifications.html">Certifications</a>
-        <a href="finance.html">Finance</a>
-        <a href="fiction.html">Fiction</a>
-        <a href="blog.html">Blog</a>
-        <a href="shop.html">Shop</a>
-        <a href="about.html">About</a>
-      </div>
-      <div class="nav-cta">
-        <a href="books.html" class="btn btn-primary btn-sm">Browse Books</a>
-        <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
-      </div>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-name">Maxwell Pepper</span>
+      <span class="nav-logo-sub">Books &amp; Publishing</span>
+    </a>
+    <div class="nav-links">
+      <a href="practice/">Free practice tests</a>
+      <a href="books.html">All books</a>
+      <a href="blog.html">Study tips</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#books">Books</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#why">Why Story-Driven</a>
+      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
+    </div>
+    <div class="nav-cta">
+      <a href="books.html" class="nav-btn">Browse Books</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
-
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close" aria-label="Close">✕</button>
+  <a href="practice/">Free practice tests</a>
+  <a href="books.html">All books</a>
+  <a href="blog.html">Study tips</a>
+  <a href="about.html">About</a>
+  <a href="shop.html">Shop</a>
+  <a href="index.html#books">Books</a>
+  <a href="index.html#categories">Categories</a>
+  <a href="index.html#why">Why Story-Driven</a>
+  <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
+</div>
 <div class="mobile-menu" id="mobile-menu">
   <button class="mobile-menu-close" id="mobile-close">✕</button>
   <a href="practice/">Free practice tests</a>
@@ -110,7 +122,7 @@
     <div class="books-grid">
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-backflow.jpg" alt="Backflow Prevention Tester Exam Prep" width="400" height="600" loading="lazy">
+          <img src="images/cover-backflow.jpg" alt="Backflow Prevention Tester Exam Prep" loading="lazy" width="400" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -126,7 +138,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-pool-spa.jpg" alt="Certified Pool/Spa Operator Exam Prep" width="400" height="600" loading="lazy">
+          <img src="images/cover-pool-spa.jpg" alt="Certified Pool/Spa Operator Exam Prep" loading="lazy" width="400" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -142,7 +154,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-shear-line.jpg" alt="Shear Line: Locksmith Certification &amp; License Exam Study Guide" width="400" height="600" loading="lazy">
+          <img src="images/cover-shear-line.jpg" alt="Shear Line: Locksmith Certification &amp; License Exam Study Guide" loading="lazy" width="400" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -158,7 +170,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-isa-arborist.jpg" alt="ISA Certified Arborist Exam Prep" width="943" height="1500" loading="lazy">
+          <img src="images/cover-isa-arborist.jpg" alt="ISA Certified Arborist Exam Prep" loading="lazy" width="943" height="1500">
           <div class="book-badge">Best Seller</div>
         </div>
         <div class="book-body">
@@ -174,7 +186,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/faa-part-107-study-guide-cover.jpg" alt="FAA Part 107 Remote Pilot Study Guide" width="1000" height="1499" loading="lazy">
+          <img src="images/faa-part-107-study-guide-cover.jpg" alt="FAA Part 107 Remote Pilot Study Guide" loading="lazy" width="1000" height="1499">
         </div>
         <div class="book-body">
           <div class="book-category">Certifications</div>
@@ -189,7 +201,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-aws.jpg" alt="AWS Cloud Practitioner (CLF-C02) Study Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-aws.jpg" alt="AWS Cloud Practitioner (CLF-C02) Study Guide" loading="lazy" width="943" height="1500">
           <div class="book-badge">2025 Edition</div>
         </div>
         <div class="book-body">
@@ -205,7 +217,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-series-65.jpg" alt="Series 65 Prep: An Entertaining Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-series-65.jpg" alt="Series 65 Prep: An Entertaining Guide" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Certifications</div>
@@ -221,7 +233,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-series-66.jpg" alt="Series 66 Exam Prep" width="377" height="600" loading="lazy">
+          <img src="images/cover-series-66.jpg" alt="Series 66 Exam Prep" loading="lazy" width="377" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -238,7 +250,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-fe-civil.jpg" alt="FE Civil Exam Prep: A Story-Driven Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-fe-civil.jpg" alt="FE Civil Exam Prep: A Story-Driven Guide" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Certifications</div>
@@ -253,7 +265,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-pe-mechanical.jpg" alt="PE Mechanical Exam Prep" width="600" height="600" loading="lazy">
+          <img src="images/cover-pe-mechanical.jpg" alt="PE Mechanical Exam Prep" loading="lazy" width="600" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -269,7 +281,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/fs-ps-surveying-exam-cover.jpg" alt="FS-PS Exam Prep" width="943" height="1500" loading="lazy">
+          <img src="images/fs-ps-surveying-exam-cover.jpg" alt="FS-PS Exam Prep" loading="lazy" width="943" height="1500">
           <div class="book-badge">2025 Edition</div>
         </div>
         <div class="book-body">
@@ -286,7 +298,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-cicerone.jpg" alt="Cicerone Exam Prep: The Brewer's Odyssey" width="943" height="1500" loading="lazy">
+          <img src="images/cover-cicerone.jpg" alt="Cicerone Exam Prep: The Brewer's Odyssey" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Certifications</div>
@@ -301,7 +313,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/applied-jewelry-professional-cover.jpg" alt="Applied Jewelry Professional Exam Prep" width="400" height="600" loading="lazy">
+          <img src="images/applied-jewelry-professional-cover.jpg" alt="Applied Jewelry Professional Exam Prep" loading="lazy" width="400" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -317,7 +329,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-epa-608.jpg" alt="EPA 608 Universal Certification Prep" width="600" height="600" loading="lazy">
+          <img src="images/cover-epa-608.jpg" alt="EPA 608 Universal Certification Prep" loading="lazy" width="600" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -333,7 +345,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-pesticide.jpg" alt="Pesticide Applicator Core Exam" width="600" height="600" loading="lazy">
+          <img src="images/cover-pesticide.jpg" alt="Pesticide Applicator Core Exam" loading="lazy" width="600" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -349,7 +361,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-notary.jpg" alt="Notary Public Certification Prep" width="400" height="600" loading="lazy">
+          <img src="images/cover-notary.jpg" alt="Notary Public Certification Prep" loading="lazy" width="400" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -365,7 +377,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-act-vocabulary.jpg" alt="ACT Vocabulary: The Cipher Conspiracy" width="943" height="1500" loading="lazy">
+          <img src="images/cover-act-vocabulary.jpg" alt="ACT Vocabulary: The Cipher Conspiracy" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Certifications</div>
@@ -380,7 +392,7 @@
 
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
-          <img src="images/cover-parapro.jpg" alt="ParaPro Assessment Study Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-parapro.jpg" alt="ParaPro Assessment Study Guide" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Certifications</div>
@@ -395,7 +407,7 @@
 
       <div class="book-card" data-category="hobby">
         <div class="book-cover-wrap">
-          <img src="images/cover-ham-radio.jpg" alt="Ham Radio License Study Guide" width="943" height="1500" loading="lazy">
+          <img src="images/cover-ham-radio.jpg" alt="Ham Radio License Study Guide" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Hobby</div>
@@ -410,7 +422,7 @@
 
       <div class="book-card" data-category="hobby">
         <div class="book-cover-wrap">
-          <img src="images/mold-odor-removal-guide-cover.jpg" alt="The Mold Odor Removal Guide" width="943" height="1500" loading="lazy">
+          <img src="images/mold-odor-removal-guide-cover.jpg" alt="The Mold Odor Removal Guide" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Hobby / Home</div>
@@ -425,7 +437,7 @@
 
       <div class="book-card" data-category="hobby">
         <div class="book-cover-wrap">
-          <img src="images/cover-highland-cow.jpg" alt="Highland Cow &amp; Friends" width="464" height="600" loading="lazy">
+          <img src="images/cover-highland-cow.jpg" alt="Highland Cow &amp; Friends" loading="lazy" width="464" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -441,7 +453,7 @@
 
       <div class="book-card" data-category="finance">
         <div class="book-cover-wrap">
-          <img src="images/the-market-doesnt-owe-you-cover.jpg" alt="The Market Doesn't Owe You" width="943" height="1500" loading="lazy">
+          <img src="images/the-market-doesnt-owe-you-cover.jpg" alt="The Market Doesn't Owe You" loading="lazy" width="943" height="1500">
           <div class="book-badge">Best Seller</div>
         </div>
         <div class="book-body">
@@ -457,7 +469,7 @@
 
       <div class="book-card" data-category="finance">
         <div class="book-cover-wrap">
-          <img src="images/cover-wall-street-apprentice.jpg" alt="Wall Street's Apprentice" width="943" height="1500" loading="lazy">
+          <img src="images/cover-wall-street-apprentice.jpg" alt="Wall Street's Apprentice" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Finance</div>
@@ -472,7 +484,7 @@
 
       <div class="book-card" data-category="finance">
         <div class="book-cover-wrap">
-          <img src="images/cover-escape-plan.jpg" alt="The Escape Plan" width="943" height="1500" loading="lazy">
+          <img src="images/cover-escape-plan.jpg" alt="The Escape Plan" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Finance</div>
@@ -487,7 +499,7 @@
 
       <div class="book-card" data-category="fiction">
         <div class="book-cover-wrap">
-          <img src="images/cover-wolric.jpg" alt="Wolric: Overcome Worry" width="943" height="1500" loading="lazy">
+          <img src="images/cover-wolric.jpg" alt="Wolric: Overcome Worry" loading="lazy" width="943" height="1500">
         </div>
         <div class="book-body">
           <div class="book-category">Fiction</div>
@@ -502,7 +514,7 @@
 
       <div class="book-card" data-category="fiction">
         <div class="book-cover-wrap">
-          <img src="images/cover-dead-freight.jpg" alt="Dead Freight" width="377" height="600" loading="lazy">
+          <img src="images/cover-dead-freight.jpg" alt="Dead Freight" loading="lazy" width="377" height="600">
           <div class="book-badge">New</div>
         </div>
         <div class="book-body">
@@ -535,26 +547,71 @@
 
 <section class="section"><div class="container"><h2>More guides</h2><ul><li><a href="act-vocabulary-cipher-conspiracy.html">ACT Vocabulary: The Cipher Conspiracy</a></li><li><a href="aws-cloud-practitioner-guide.html">How to pass the CLF-C02</a></li><li><a href="aws-cloud-practitioner.html">AWS Cloud Practitioner (CLF-C02) Study Guide</a></li><li><a href="blog/7-ways-adults-learn-faster.html">7 ways busy adults learn faster</a></li><li><a href="blog/aws-cloud-practitioner-exam-guide.html">AWS Cloud Practitioner Exam Guide</a></li><li><a href="blog/financial-independence-strategies-compared.html">5 Paths to Financial Independence</a></li><li><a href="blog/ham-radio-technician-license-guide.html">Ham Radio Technician License</a></li><li><a href="blog/income-first-investing-vs-growth-investing.html">Income-First Investing vs. Growth Investing</a></li><li><a href="blog/market-doesnt-owe-you.html">The market doesn't owe you</a></li><li><a href="blog/parapro-assessment-complete-guide.html">ParaPro Assessment Complete Study Guide</a></li><li><a href="blog/why-story-learning-works.html">Why story-based learning works</a></li><li><a href="books/act-vocabulary.html">ACT Vocabulary</a></li><li><a href="books/applied-jewelry-professional.html">Applied Jewelry Professional Exam Prep</a></li><li><a href="books/aws-cloud-practitioner.html">AWS Cloud Practitioner Study Guide</a></li><li><a href="books/backflow-prevention-tester.html">Backflow Prevention Tester Exam Prep</a></li><li><a href="books/certified-pool-spa-operator.html">Certified Pool/Spa Operator Exam Prep</a></li><li><a href="books/cicerone-exam-prep.html">Cicerone exam prep</a></li><li><a href="books/dead-freight.html">Dead Freight</a></li><li><a href="books/epa-608-universal.html">EPA 608 Universal Certification Prep</a></li><li><a href="books/ham-radio-license-study-guide.html">Ham Radio License Study Guide</a></li><li><a href="books/highland-cow-and-friends.html">Highland Cow &amp; Friends</a></li><li><a href="books/mold-odor-removal.html">Mold Odor Removal Guide</a></li><li><a href="books/notary-public-certification.html">Notary Public Certification Prep</a></li><li><a href="books/parapro-study-guide.html">ParaPro Study Guide</a></li><li><a href="books/pe-mechanical-exam-prep.html">PE Mechanical Exam Prep</a></li><li><a href="books/pesticide-applicator-core.html">Pesticide Applicator Core Exam</a></li><li><a href="books/shear-line-locksmith.html">Shear Line locksmith exam</a></li><li><a href="books/the-escape-plan.html">The Escape Plan</a></li><li><a href="books/the-market-doesnt-owe-you.html">The Market Doesn't Owe You</a></li><li><a href="books/wall-streets-apprentice.html">Wall Street's Apprentice</a></li><li><a href="books/wolric.html">Wolric</a></li><li><a href="cicerone-exam-prep.html">Cicerone Exam Prep: The Brewer's Odyssey</a></li><li><a href="faa-part-107-study-guide.html">FAA Part 107 Remote Pilot Study Guide</a></li><li><a href="fe-civil-exam-prep.html">FE Civil Exam Prep</a></li><li><a href="fe-civil-prep.html">How to Pass the FE Civil Exam</a></li><li><a href="fs-ps-exam-prep.html">FS and PS exam prep</a></li><li><a href="ham-radio-license-study-guide.html">Technician class ham radio</a></li><li><a href="isa-arborist-exam-prep.html">Certified Arborist exam prep</a></li><li><a href="mold-odor-removal-guide.html">The Mold Odor Removal Guide</a></li><li><a href="parapro-assessment-study-guide.html">ParaPro Assessment Study Guide</a></li><li><a href="parapro-study-guide.html">How to Pass the ParaPro Assessment</a></li><li><a href="series-65-exam-prep.html">Series 65 Prep: An Entertaining Guide</a></li><li><a href="series-65-guide.html">Series 65 exam study guide</a></li><li><a href="the-escape-plan.html">Financial freedom</a></li><li><a href="the-market-doesnt-owe-you.html">Income investing book</a></li><li><a href="wall-streets-apprentice.html">SIE exam study guide</a></li><li><a href="wolric-overcome-worry.html">Wolric: Overcome Worry</a></li></ul></div></section>
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="nav-logo">
-          <span class="nav-logo-name">Maxwell Pepper</span>
-          <span class="nav-logo-sub" style="color:var(--gold-light);">Books &amp; Publishing</span>
-        </div>
-        <p>Practical, story-driven books designed to help everyday people succeed.</p>
-        <div class="social-links" style="margin-top:20px;">
-          <a href="#">📚</a><a href="#">𝕏</a><a href="#">📷</a><a href="#">▶</a>
-        </div>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-heading">On this site</p>
+      <div class="footer-links">
+        <a href="books.html">Maxwell Pepper books</a>
+        <a href="practice/">Free practice tests</a>
+        <a href="blog.html">Study tips</a>
+        <a href="certifications.html">Certification study guides</a>
+        <a href="finance.html">Income investing books</a>
+        <a href="fiction.html">Adventure fiction</a>
+        <a href="about.html">Maxwell Pepper</a>
+        <a href="shop.html">Maxwell Pepper shop</a>
       </div>
-      <div class="footer-col"><p class="footer-heading">Books</p><a href="practice/">Free practice tests</a><a href="certifications.html">Certifications</a><a href="finance.html">Finance</a><a href="fiction.html">Fiction</a><a href="books.html">All Books</a></div>
-      <div class="footer-col"><p class="footer-heading">Resources</p><a href="blog.html">Blog</a><a href="certifications.html">Study Guides</a><a href="about.html">About Maxwell</a><a href="shop.html">Shop</a></div>
-      <div class="footer-col"><p class="footer-heading">Connect</p><a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank">Amazon Author Page</a><a href="mailto:hello@prodecapublishing.com">Contact</a><a href="#">Newsletter</a></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2025 Maxwell Pepper Books. All rights reserved.</span>
-      <span style="color:rgba(255,255,255,.35);">Designed to inspire. Built to last.</span>
+    <div class="footer-brand">
+      <div class="footer-brand-name">Maxwell Pepper</div>
+      <div class="footer-brand-sub">Books &amp; Publishing</div>
+      <p>Story-driven books for everyday people who want to pass exams, build wealth, and think bigger.</p>
     </div>
+    <div>
+            <p class="footer-heading">Certifications</p>
+      <div class="footer-links">
+        <a href="practice/">Free practice tests</a><a href="https://www.amazon.com/dp/B0HLZVS492" target="_blank">Backflow Tester</a>
+        <a href="https://www.amazon.com/dp/B0HH9BC87F" target="_blank">Pool/Spa Operator</a>
+        <a href="https://www.amazon.com/dp/B0HT44R5NK" target="_blank">Shear Line</a>
+        <a href="https://www.amazon.com/dp/B0GX2VKG2X" target="_blank">ISA Arborist</a>
+        <a href="https://www.amazon.com/dp/B0FD8LSJNB" target="_blank">FAA Part 107</a>
+        <a href="https://www.amazon.com/dp/B0FHHG1PHF" target="_blank">AWS Cloud Practitioner</a>
+        <a href="https://www.amazon.com/dp/B0DSH69FS3" target="_blank">Series 65</a>
+        <a href="https://www.amazon.com/dp/B0H5CLSVP8" target="_blank">Series 66</a>
+        <a href="https://www.amazon.com/dp/B0GX1WYMMZ" target="_blank">FE Civil</a>
+        <a href="https://www.amazon.com/dp/B0HGR2YFG4" target="_blank">PE Mechanical</a>
+        <a href="https://www.amazon.com/dp/B0FG32RYDY" target="_blank">FS-PS Exam Prep</a>
+        <a href="https://www.amazon.com/dp/B0GX2YVJLJ" target="_blank">Cicerone</a>
+        <a href="https://www.amazon.com/dp/B0HLV97MV8" target="_blank">Applied Jewelry</a>
+        <a href="https://www.amazon.com/dp/B0HGYVXCQJ" target="_blank">EPA 608</a>
+        <a href="https://www.amazon.com/dp/B0HGZNM4DG" target="_blank">Pesticide Applicator</a>
+        <a href="https://www.amazon.com/dp/B0HJ35TK9P" target="_blank">Notary Public</a>
+        <a href="https://www.amazon.com/dp/B0DY7K3879" target="_blank">ACT Vocabulary</a>
+        <a href="https://www.amazon.com/dp/B0FLWH4DY4" target="_blank">ParaPro</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-heading">Finance &amp; More</p>
+      <div class="footer-links">
+        <a href="https://www.amazon.com/dp/B0GHG3F4M9" target="_blank">The Market Doesn't Owe You</a>
+        <a href="https://www.amazon.com/dp/B0FXGD83TW" target="_blank">Wall Street's Apprentice</a>
+        <a href="https://www.amazon.com/dp/B0F6LHDNVX" target="_blank">The Escape Plan</a>
+        <a href="https://www.amazon.com/dp/B0FHDSSN6V" target="_blank">Ham Radio License Guide</a>
+        <a href="https://www.amazon.com/dp/B0FLB2L2DZ" target="_blank">Mold Odor Removal Guide</a>
+        <a href="https://www.amazon.com/dp/B0HNF1LB8D" target="_blank">Highland Cow &amp; Friends</a>
+        <a href="https://www.amazon.com/dp/B0F67F3KY4" target="_blank">Wolric</a>
+        <a href="https://www.amazon.com/dp/B0HL6DMPHN" target="_blank">Dead Freight</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-heading">Connect</p>
+      <div class="footer-links">
+        <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank">Amazon Author Page</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Maxwell Pepper Books. All rights reserved.</span>
+    <span>Built to inspire. Written to last.</span>
   </div>
 </footer>
 
