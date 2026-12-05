@@ -47,50 +47,36 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/publishing-bridge.css">
 </head>
 <body class="page-site">
 
-<nav id="navbar">
+<nav id="navbar" aria-label="Main navigation">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">
-      <span class="nav-logo-name">Maxwell Pepper</span>
-      <span class="nav-logo-sub">Books &amp; Publishing</span>
+    <a href="/" class="nav-logo publishing-nav-logo" aria-label="Prodeca Publishing home">
+      <img src="/android-chrome-192x192.png" alt="" width="38" height="38">
+      <span><span class="nav-logo-name">Prodeca Publishing</span><span class="nav-logo-sub">An imprint of Prodeca Consulting LLC</span></span>
     </a>
     <div class="nav-links">
-      <a href="practice/">Free practice tests</a>
-      <a href="books.html">All books</a>
-      <a href="blog.html">Study tips</a>
-      <a href="about.html">About</a>
-      <a href="shop.html">Shop</a>
-      <a href="index.html#books">Books</a>
-      <a href="index.html#categories">Categories</a>
-      <a href="index.html#why">Why Story-Driven</a>
-      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
+      <a href="/books.html" aria-current="page">Books</a>
+      <a href="/blog.html">Study Tips</a>
+      <a href="/study/">Study Hub</a>
+      <a href="/app/">The App</a>
+      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K">Amazon ↗</a>
     </div>
     <div class="nav-cta">
-      <a href="books.html" class="nav-btn">Browse Books</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="/app/" class="nav-btn">Start Free Practice</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open site menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
-  <button class="mobile-close" id="mobile-close" aria-label="Close">✕</button>
-  <a href="practice/">Free practice tests</a>
-  <a href="books.html">All books</a>
-  <a href="blog.html">Study tips</a>
-  <a href="about.html">About</a>
-  <a href="shop.html">Shop</a>
-  <a href="index.html#books">Books</a>
-  <a href="index.html#categories">Categories</a>
-  <a href="index.html#why">Why Story-Driven</a>
-  <a href="https://www.amazon.com/stores/author/B0FBJ1C23K?ccs_id=b8b44d1a-534c-484b-9504-bbf1e9ed1a37" target="_blank" rel="noopener">Amazon</a>
-</div>
-<div class="mobile-menu" id="mobile-menu">
-  <button class="mobile-menu-close" id="mobile-close">✕</button>
-  <a href="practice/">Free practice tests</a>
-  <a href="index.html">Home</a><a href="books.html">Books</a><a href="certifications.html">Certifications</a>
-  <a href="finance.html">Finance</a><a href="fiction.html">Fiction</a><a href="blog.html">Blog</a>
-  <a href="shop.html">Shop</a><a href="about.html">About</a>
+  <button class="mobile-close" id="mobile-close" type="button" aria-label="Close site menu">×</button>
+      <a href="/books.html" aria-current="page">Books</a>
+      <a href="/blog.html">Study Tips</a>
+      <a href="/study/">Study Hub</a>
+      <a href="/app/">The App</a>
+      <a href="https://www.amazon.com/stores/author/B0FBJ1C23K">Amazon ↗</a>
 </div>
 
 <!-- Page Hero -->
@@ -99,9 +85,11 @@
     <div class="section-tag" style="margin:0 auto 16px;">Complete Catalog</div>
     <h1 class="display-lg">Maxwell Pepper books</h1>
     <div class="gold-line" style="margin:14px auto 20px;"></div>
-    <p class="section-subtitle" style="margin:0 auto;">Maxwell Pepper books: Every Maxwell Pepper book, organized by category. Filter by topic or search by title.</p>
+    <p class="section-subtitle" style="margin:0 auto;">Browse Maxwell Pepper’s exam guides, finance books, and fiction. Use the links on companion guides to practice the same exam in Prodeca Prep.</p>
   </div>
 </div>
+
+<div class="container publishing-callout"><p><strong>Studying for an exam?</strong> Find the matching book, app track, and study tips in one place.</p><a href="/study/">Find your study path <span aria-hidden="true">→</span></a></div>
 
 <!-- Filter Bar -->
 <section class="section-sm">
@@ -120,6 +108,18 @@
 
     <!-- Books Grid -->
     <div class="books-grid">
+    <div class="book-card" data-category="certifications">
+        <div class="book-cover-wrap">
+          <img src="/images/cover-extra-desk.jpg" alt="The Extra Desk by Maxwell Pepper" loading="lazy" width="640" height="1024">
+        </div>
+        <div class="book-body">
+          <div class="book-category">Education &amp; admissions</div>
+          <div class="book-title"><a href="/books/the-extra-desk.html">The Extra Desk</a></div>
+          <p class="book-desc">Story-driven study for ParaPathways Reading &amp; Writing and Mathematics.</p>
+          <a href="https://www.amazon.com/dp/B0HT86WLGR" class="btn btn-amazon btn-sm">View on Amazon</a>
+          <a class="publishing-practice-link" href="/books/the-extra-desk.html#companion-practice">Choose a practice section <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
       <div class="book-card" data-category="certifications">
         <div class="book-cover-wrap">
           <img src="images/cover-backflow.jpg" alt="Backflow Prevention Tester Exam Prep" loading="lazy" width="400" height="600">
@@ -132,6 +132,7 @@
           <div class="book-actions">
             <a href="books/backflow-prevention-tester.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HLZVS492" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/backflow-tester/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -148,6 +149,7 @@
           <div class="book-actions">
             <a href="books/certified-pool-spa-operator.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HH9BC87F" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/pool-spa-operator/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -164,6 +166,7 @@
           <div class="book-actions">
             <a href="books/shear-line-locksmith.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HT44R5NK" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/shear-line-locksmith/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -180,6 +183,7 @@
           <div class="book-actions">
             <a href="books/isa-arborist-exam-prep.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0GX2VKG2X" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/isa-certified-arborist/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/how-to-pass-isa-arborist-exam.html">How to pass the ISA arborist exam</a></div>
         </div>
       </div>
@@ -195,6 +199,7 @@
           <div class="book-actions">
             <a href="books/faa-part-107-study-guide.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0FD8LSJNB" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/faa-part-107/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="practice/part-107/">FAA Part 107 practice test</a><a href="blog/how-to-pass-faa-part-107-exam.html">How to pass the FAA Part 107 exam</a><a href="blog/how-hard-is-part-107.html">How hard is the FAA Part 107 test</a></div>
         </div>
       </div>
@@ -211,6 +216,7 @@
           <div class="book-actions">
             <a href="books/aws-cloud-practitioner.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0FHHG1PHF" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/aws-cloud-practitioner/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/aws-cloud-practitioner-exam-guide.html">AWS Cloud Practitioner exam guide</a></div>
         </div>
       </div>
@@ -227,6 +233,7 @@
             <a href="books/series-65-guide.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="practice/series-65/" class="btn btn-outline btn-sm">Free practice</a>
             <a href="https://www.amazon.com/dp/B0DSH69FS3" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/series-65/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/how-to-pass-series-65-exam.html">How to pass the Series 65 exam</a><a href="blog/series-66-vs-series-65.html">Series 66 vs Series 65</a></div>
         </div>
       </div>
@@ -244,6 +251,7 @@
             <a href="books/series-66-exam-prep.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="practice/series-66/" class="btn btn-outline btn-sm">Free practice</a>
             <a href="https://www.amazon.com/dp/B0H5CLSVP8" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/series-66/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/series-66-vs-series-65.html">Series 66 vs Series 65</a><a href="blog/how-to-pass-series-65-exam.html">How to pass the Series 65 exam</a></div>
         </div>
       </div>
@@ -259,6 +267,7 @@
           <div class="book-actions">
             <a href="books/fe-civil-prep.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0GX1WYMMZ" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/fe-civil/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/fe-civil-exam-guide.html">FE Civil exam guide</a></div>
         </div>
       </div>
@@ -275,6 +284,7 @@
           <div class="book-actions">
             <a href="books/pe-mechanical-exam-prep.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HGR2YFG4" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/study/?q=PE%20Mechanical%20Exam%20Prep">Find matching exam tracks <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -292,6 +302,7 @@
             <a href="books/fsps-exam-prep.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="practice/fs-ps-surveying/" class="btn btn-outline btn-sm">Free practice</a>
             <a href="https://www.amazon.com/dp/B0FG32RYDY" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/study/?q=FS%20and%20PS%20Exam%20Prep%3A%20A%20Surveyor%27s%20Tale">Find matching exam tracks <span aria-hidden="true">→</span></a>
           <a href="blog/fs-exam-study-plan.html">FS exam study plan</a></div>
         </div>
       </div>
@@ -307,6 +318,7 @@
           <div class="book-actions">
             <a href="books/cicerone-exam-prep.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0GX2YVJLJ" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/study/?q=Cicerone%20Exam%20Prep%3A%20The%20Brewer%E2%80%99s%20Odyssey">Find matching exam tracks <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -323,6 +335,7 @@
           <div class="book-actions">
             <a href="books/applied-jewelry-professional.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HLV97MV8" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/gia-ajp/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -339,6 +352,7 @@
           <div class="book-actions">
             <a href="books/epa-608-universal.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HGYVXCQJ" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/epa-608/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -355,6 +369,7 @@
           <div class="book-actions">
             <a href="books/pesticide-applicator-core.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HGZNM4DG" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/pesticide-core/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -371,6 +386,7 @@
           <div class="book-actions">
             <a href="books/notary-public-certification.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0HJ35TK9P" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/notary-public/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -386,6 +402,7 @@
           <div class="book-actions">
             <a href="books/act-vocabulary.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0DY7K3879" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/act-vocabulary/">Practice this exam <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -401,6 +418,7 @@
           <div class="book-actions">
             <a href="books/parapro-study-guide.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0FLWH4DY4" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/parapro-1755/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/parapro-assessment-complete-guide.html">ParaPro assessment study guide</a></div>
         </div>
       </div>
@@ -416,6 +434,7 @@
           <div class="book-actions">
             <a href="books/ham-radio-license-study-guide.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0FHDSSN6V" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/ham-technician/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/ham-radio-technician-license-guide.html">Ham radio technician license guide</a></div>
         </div>
       </div>
@@ -478,6 +497,7 @@
           <div class="book-actions">
             <a href="books/wall-streets-apprentice.html" class="btn btn-outline btn-sm">View Details</a>
             <a href="https://www.amazon.com/dp/B0FXGD83TW" target="_blank" class="btn btn-amazon btn-sm">Buy on Amazon</a>
+            <a class="publishing-practice-link" href="/app/sie/">Practice this exam <span aria-hidden="true">→</span></a>
           <a href="blog/sie-exam-complete-guide.html">FINRA SIE exam guide</a></div>
         </div>
       </div>
@@ -562,8 +582,8 @@
       </div>
     </div>
     <div class="footer-brand">
-      <div class="footer-brand-name">Maxwell Pepper</div>
-      <div class="footer-brand-sub">Books &amp; Publishing</div>
+      <div class="footer-brand-name">Prodeca Publishing</div>
+      <div class="footer-brand-sub">An imprint of Prodeca Consulting LLC</div>
       <p>Story-driven books for everyday people who want to pass exams, build wealth, and think bigger.</p>
     </div>
     <div>
