@@ -1,0 +1,10 @@
+/* Reading-to-practice panel on catalog and study guide entry pages. */
+.prep-companion {box-sizing:border-box;background:#fcf8ef;color:#263136;border:1px solid #e2d8c2;border-inline-start:4px solid #a27a35;border-radius:12px;padding:clamp(16px,2.8vw,24px);margin:22px 0;}
+.prep-companion .prep-label {margin:0 0 5px;font:700 .73rem/1.4 var(--font-body,system-ui,sans-serif);letter-spacing:.1em;text-transform:uppercase;color:#6b5022;}
+.prep-companion h2.prep-title {font-family:var(--font-display,Georgia,serif);font-weight:600;font-size:clamp(1.35rem,2.6vw,1.75rem);line-height:1.12;color:#263136;margin:0 0 8px;padding:0;border:0;}
+.prep-companion .prep-copy {font-size:.96rem;line-height:1.5;color:#39454b;margin:0 0 12px;}
+.prep-companion .prep-actions {display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;}
+.prep-companion .prep-actions a {display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:8px 13px;font-weight:650;font-size:.9rem;line-height:1.3;text-align:left;border-radius:8px;text-decoration:none;color:#fff;background:#273b41;overflow-wrap:anywhere;}
+.prep-companion .prep-actions a:hover {background:#172e35;color:#fff;}
+.prep-companion .prep-actions a.prep-directory {color:#35515a;background:transparent;text-decoration:underline;text-underline-offset:.2em;}
+.prep-companion a:focus-visible {outline:3px solid #8b6117;outline-offset:3px;}
