@@ -116,3 +116,37 @@
   padding: 22px 24px; margin: 24px 0 36px; box-shadow: var(--shadow-sm);
 }
 .quiz-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+
+/* Free-practice entry point and worked sample drills. */
+.practice-launch {
+  max-width: 720px;
+  padding: 16px 18px;
+  margin: 0 0 24px;
+  background: var(--gold-pale);
+  border: 1px solid var(--beige-dark);
+  border-radius: var(--radius-md);
+}
+.practice-launch p { margin: 8px 0 0; color: var(--text-body); font-size: .9rem; }
+.practice-launch-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; }
+.practice-launch .btn { white-space: normal; text-align: center; justify-content: center; min-height: 44px; }
+.practice-launch-secondary { display: inline-flex; align-items: center; min-height: 44px; color: var(--charcoal); text-decoration: underline; text-underline-offset: .2em; }
+.practice-launch :focus-visible, .practice-worked :focus-visible { outline: 3px solid #164875; outline-offset: 3px; }
+.practice-worked, #sample-questions { scroll-margin-top: 105px; }
+.practice-worked { margin: 36px 0 24px; }
+.practice-worked > p { max-width: 66ch; }
+.practice-worked .display-md { font-size: clamp(1.65rem, 2.4vw, 2.3rem); margin: .15rem 0 .6rem; }
+.practice-drill-chart { max-width: 480px; margin: 16px 0; }
+.practice-drill-chart svg { display: block; max-width: none; }
+.practice-drill-card { background: white; border: 1px solid var(--beige-mid); border-radius: var(--radius-md); padding: 14px 18px; margin: 12px 0; }
+.practice-drill-card h3 { font-size: 1.05rem; margin: 0 0 .4rem; color: var(--charcoal); }
+.practice-drill-card ol { padding-left: 1.25rem; margin: .45rem 0; }
+.practice-drill-card li { list-style: upper-alpha; margin: .2rem 0; }
+.practice-drill-card summary { cursor: pointer; font-weight: 700; min-height: 44px; padding: .55rem 0; }
+.practice-drill-card details p { margin: 0 0 .2rem; }
+.practice-drill-sources { font-size: .88rem; }
+@media (max-width: 460px) {
+  .practice-launch-actions .btn { width: 100%; }
+}
+
+/* Long score-result actions must wrap at phone widths. */
+body.page-site .quiz-actions .btn { min-width: 0; max-width: 100%; white-space: normal; text-align: center; }
