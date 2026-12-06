@@ -564,4 +564,28 @@
     <loc>https://prodecapublishing.com/app/sie/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
+  <url>
+    <loc>https://prodecapublishing.com/app/series-63/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/app/series-63/quiz/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/app/series-63/cards/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/app/series-63/tests/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

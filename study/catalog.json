@@ -15,6 +15,16 @@
       "tipTitle": "How to pass the FAA Part 107 exam"
     },
     {
+      "id": "series-63",
+      "title": "Series 63",
+      "fullName": "Series 63: Uniform Securities Agent State Law Exam",
+      "group": "finance",
+      "category": "Finance & securities",
+      "issuer": "NASAA (administered by FINRA)",
+      "bookTitle": "Series 63 Exam Study Guide: Neither a Borrower nor a Lender",
+      "app": "/app/series-63/"
+    },
+    {
       "id": "series-65",
       "title": "Series 65",
       "fullName": "Series 65: Uniform Investment Adviser Law Exam",
