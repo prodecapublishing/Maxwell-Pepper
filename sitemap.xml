@@ -570,49 +570,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url>
-    <loc>https://prodecapublishing.com/app/series-63/quiz/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://prodecapublishing.com/app/series-63/cards/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://prodecapublishing.com/app/series-63/tests/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url><loc>https://prodecapublishing.com/app/act-vocabulary/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/aws-cloud-practitioner/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/backflow-tester/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/certified-beer-server/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/certified-cicerone-written/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/epa-608/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/faa-part-107/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/fe-civil/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/gia-ajp/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/ham-technician/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/isa-certified-arborist/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/ncees-fs/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/ncees-ps/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/notary-public/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/parapathways-5758/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/parapathways-5759/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/parapro-1755/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/pe-mech-hvac/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/pe-mech-mdm/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/pe-mech-tfs/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/pesticide-core/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/pool-spa-operator/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/series-63/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/series-65/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/series-66/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/shear-line-locksmith/coach/</loc></url>
-  <url><loc>https://prodecapublishing.com/app/sie/coach/</loc></url>
 </urlset>
