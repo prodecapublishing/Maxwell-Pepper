@@ -1,0 +1,185 @@
+/* Exam landing pages: homepage header, footer, and colors around the quiz.
+   Rules are scoped so they do not restyle the interactive app inside #root. */
+body.exam-landing {
+  margin: 0;
+  height: auto;
+  overflow: auto;
+  background: #faf7f2;
+  color: #2c3a45;
+}
+html:has(body.exam-landing) {
+  height: auto;
+  scroll-padding-top: 96px;
+}
+body.exam-landing #root {
+  display: flex;
+  flex: none;
+  height: calc(100dvh - 82px);
+  min-height: 560px;
+  overflow: hidden;
+  background: #faf7f2;
+}
+body.exam-landing .app-fallback {
+  margin: 0;
+  padding: 28px 22px;
+  max-width: 40rem;
+  font: 400 1rem/1.55 "DM Sans", system-ui, sans-serif;
+  color: #53636e;
+}
+
+body.exam-landing .wrap { width: min(100% - 56px, 1160px); margin-inline: auto; }
+body.exam-landing .skip-link {
+  position: fixed; z-index: 20; top: 10px; left: 12px; padding: 10px 16px;
+  background: #fff; color: #1e2a32; transform: translateY(-150%);
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+body.exam-landing .skip-link:focus { transform: translateY(0); }
+body.exam-landing :focus-visible { outline: 3px solid #9a4e19; outline-offset: 4px; }
+
+body.exam-landing .site-header {
+  background: #faf7f2;
+  border-bottom: 1px solid #e8dfd1;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+body.exam-landing .header-grid {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 28px; min-height: 82px;
+}
+body.exam-landing .wordmark {
+  display: inline-flex; text-decoration: none; align-items: center; gap: 12px;
+  min-width: 0; color: #1e2a32;
+}
+body.exam-landing .wordmark img { border-radius: 10px; flex: none; width: 46px; height: 46px; }
+body.exam-landing .wordmark strong {
+  display: block; font: 700 1.75rem/0.93 "Cormorant Garamond", Georgia, serif; white-space: nowrap;
+}
+body.exam-landing .wordmark small {
+  display: block; margin-top: 6px; font-size: 0.67rem; line-height: 1.3; color: #53636e;
+}
+body.exam-landing .site-header nav,
+body.exam-landing .site-footer nav {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 24px;
+}
+body.exam-landing .site-header nav a,
+body.exam-landing .site-footer nav a {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 44px;
+  text-decoration: none; font-size: 0.9rem; font-weight: 600; white-space: nowrap; color: inherit;
+}
+body.exam-landing .site-header nav a:hover,
+body.exam-landing .site-footer nav a:hover { text-decoration: underline; }
+body.exam-landing .site-header .nav-app {
+  padding: 0 15px; border-radius: 8px; background: #1e2a32; color: #fff;
+}
+body.exam-landing .site-header .nav-app:hover { background: #3d4f5c; text-decoration: none; }
+
+body.exam-landing .exam-hero {
+  background: #faf7f2;
+  border-bottom: 1px solid #e8dfd1;
+  padding: 28px 0 22px;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+body.exam-landing .eyebrow {
+  display: flex; align-items: center; gap: 9px; margin: 0;
+  color: #765516; font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.145em; text-transform: uppercase;
+}
+body.exam-landing .eyebrow > span { width: 18px; height: 1px; background: #b8924a; flex: none; }
+body.exam-landing .exam-hero h1 {
+  margin: 10px 0 12px;
+  max-width: 18ch;
+  color: #1e2a32;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+body.exam-landing .exam-hero .lede {
+  margin: 0;
+  max-width: 42rem;
+  color: #53636e;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+body.exam-landing .hero-note { margin: 12px 0 0; font-size: 0.85rem; color: #3d4f5c; font-weight: 600; }
+
+body.exam-landing .exam-guide {
+  background: #fff;
+  border-top: 1px solid #e8dfd1;
+  padding: clamp(36px, 5vw, 64px) 0 clamp(48px, 6vw, 80px);
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: #2c3a45;
+  line-height: 1.65;
+}
+body.exam-landing .exam-guide .wrap { max-width: 760px; }
+body.exam-landing .exam-guide h2 {
+  margin: 1.6em 0 0.45em;
+  color: #1e2a32;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+body.exam-landing .exam-guide h2:first-child { margin-top: 0; }
+body.exam-landing .exam-guide p { margin: 0 0 0.9em; }
+body.exam-landing .exam-guide ul,
+body.exam-landing .exam-guide ol { margin: 0 0 1em; padding-left: 1.25em; }
+body.exam-landing .exam-guide li { margin: 0.35em 0; }
+body.exam-landing .exam-guide a { color: #65480f; font-weight: 700; }
+body.exam-landing .exam-guide a:hover { color: #1e2a32; }
+body.exam-landing .exam-guide .q {
+  margin: 0 0 16px;
+  padding: 16px 18px;
+  background: #faf7f2;
+  border: 1px solid #e8dfd1;
+  border-radius: 13px;
+}
+body.exam-landing .exam-guide .q p { margin: 0 0 0.65em; }
+body.exam-landing .exam-guide .q p:last-child { margin-bottom: 0; }
+body.exam-landing .exam-guide .q ol { margin-bottom: 0.7em; }
+
+body.exam-landing .site-footer {
+  background: #1e2a32;
+  color: #f8f4ec;
+  padding: 32px 0 17px;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+body.exam-landing .footer-main {
+  display: flex; justify-content: space-between; align-items: center; gap: 22px; flex-wrap: wrap;
+}
+body.exam-landing .footer-wordmark { color: #fff; }
+body.exam-landing .footer-wordmark small,
+body.exam-landing .copyright { color: #dddfe0; }
+body.exam-landing .site-footer nav { gap: 16px; }
+body.exam-landing .copyright {
+  font-size: 0.74rem;
+  border-top: 1px solid #ffffff30;
+  margin: 22px 0 0;
+  padding-top: 14px;
+}
+body.exam-landing .site-footer :focus-visible { outline-color: #ffde9b; }
+
+@media (max-width: 875px) {
+  body.exam-landing .header-grid { min-height: 72px; gap: 18px; }
+  body.exam-landing .wordmark strong { font-size: 1.6rem; }
+  body.exam-landing .site-header nav,
+  body.exam-landing .site-footer nav { gap: 15px; }
+  body.exam-landing #root { height: calc(100dvh - 72px); }
+}
+@media (max-width: 680px) {
+  html:has(body.exam-landing) { scroll-padding-top: 125px; }
+  body.exam-landing .wrap { width: calc(100% - 32px); }
+  body.exam-landing .header-grid { display: grid; gap: 6px; padding-top: 12px; padding-bottom: 6px; }
+  body.exam-landing .site-header nav { width: 100%; justify-content: space-between; gap: 4px 8px; }
+  body.exam-landing .site-header nav a { font-size: 0.79rem; }
+  body.exam-landing .site-header .nav-app { padding-inline: 8px; }
+  body.exam-landing .wordmark img { width: 40px; height: 40px; }
+  body.exam-landing .wordmark strong { font-size: 1.58rem; }
+  body.exam-landing .footer-main { gap: 12px; }
+  body.exam-landing .site-footer nav { gap: 4px 15px; }
+  body.exam-landing #root { height: calc(100dvh - 132px); min-height: 520px; }
+}
