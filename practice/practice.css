@@ -150,3 +150,37 @@
 
 /* Long score-result actions must wrap at phone widths. */
 body.page-site .quiz-actions .btn { min-width: 0; max-width: 100%; white-space: normal; text-align: center; }
+
+/* Optional 2027 cram-sheet signup. Quizzes stay free with no sign-up. */
+.email-capture {
+  background: white;
+  border: 1px solid var(--beige-mid);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  margin: 28px 0 8px;
+  box-shadow: var(--shadow-sm);
+}
+.email-capture h2 { margin-top: 0; }
+.email-capture p { color: var(--text-muted); max-width: 66ch; }
+.email-capture form { display: grid; gap: 12px; max-width: 520px; margin-top: 14px; }
+.email-capture label { font-size: 0.92rem; color: var(--charcoal); }
+.email-capture input[type="email"] {
+  width: 100%;
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--beige-mid);
+  border-radius: var(--radius-sm);
+  min-height: 44px;
+}
+.email-capture .tips-row { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
+.email-capture .hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.email-capture-status { min-height: 1.3em; font-size: 0.92rem; }
+.email-capture-status.is-ok { color: #2e7d4f; }
+.email-capture-status.is-error { color: #b3412f; }
+.practice-app-link { margin: -8px 0 20px; }

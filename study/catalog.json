@@ -181,18 +181,6 @@
       "tipTitle": "ParaPro assessment guide"
     },
     {
-      "id": "act-vocabulary",
-      "title": "ACT Vocabulary",
-      "fullName": "ACT Reading Vocabulary in Context",
-      "group": "education",
-      "category": "Education & admissions",
-      "issuer": "ACT Reading skills (unofficial study companion)",
-      "bookTitle": "ACT Vocabulary: The Cipher Conspiracy",
-      "amazon": "https://www.amazon.com/dp/B0DY7K3879",
-      "app": "/app/act-vocabulary/",
-      "bookPage": "/books/act-vocabulary.html"
-    },
-    {
       "id": "aws-cloud-practitioner",
       "title": "AWS Cloud Practitioner",
       "fullName": "AWS Certified Cloud Practitioner (CLF-C02)",
