@@ -59,7 +59,7 @@
       "group": "finance",
       "category": "Finance & securities",
       "issuer": "FINRA",
-      "bookTitle": "Wall Street’s Apprentice",
+      "bookTitle": "Wall Street\u2019s Apprentice",
       "amazon": "https://www.amazon.com/dp/B0FXGD83TW",
       "app": "/app/sie/",
       "bookPage": "/books/wall-streets-apprentice.html",
@@ -73,7 +73,7 @@
       "group": "engineering",
       "category": "Engineering & surveying",
       "issuer": "NCEES",
-      "bookTitle": "The Alchemist’s Formula: FE Civil Exam Prep",
+      "bookTitle": "The Alchemist\u2019s Formula: FE Civil Exam Prep",
       "amazon": "https://www.amazon.com/dp/B0GX1WYMMZ",
       "app": "/app/fe-civil/",
       "bookPage": "/books/fe-civil-prep.html",
@@ -239,7 +239,7 @@
       "group": "trades",
       "category": "Trades & specialties",
       "issuer": "Cicerone Certification Program",
-      "bookTitle": "Cicerone Exam Prep: The Brewer’s Odyssey",
+      "bookTitle": "Cicerone Exam Prep: The Brewer\u2019s Odyssey",
       "amazon": "https://www.amazon.com/dp/B0GX2YVJLJ",
       "app": "/app/certified-beer-server/",
       "bookPage": "/books/cicerone-exam-prep.html"
@@ -251,7 +251,7 @@
       "group": "trades",
       "category": "Trades & specialties",
       "issuer": "Cicerone Certification Program",
-      "bookTitle": "Cicerone Exam Prep: The Brewer’s Odyssey",
+      "bookTitle": "Cicerone Exam Prep: The Brewer\u2019s Odyssey",
       "amazon": "https://www.amazon.com/dp/B0GX2YVJLJ",
       "app": "/app/certified-cicerone-written/",
       "bookPage": "/books/cicerone-exam-prep.html"
@@ -341,6 +341,17 @@
       "amazon": "https://www.amazon.com/dp/B0HT44R5NK",
       "app": "/app/shear-line-locksmith/",
       "bookPage": "/books/shear-line-locksmith.html"
+    },
+    {
+      "id": "mortgage-loan-originator",
+      "title": "Mortgage Loan Originator",
+      "fullName": "Mortgage Loan Originator Licensing Exam",
+      "group": "finance",
+      "category": "Finance & securities",
+      "issuer": "National mortgage loan originator licensing exam",
+      "bookTitle": "Mortgage Loan Originator Licensing Exam Study Guide",
+      "app": "/app/mortgage-loan-originator/",
+      "bookPage": "/books/mortgage-loan-originator-study-guide.html"
     }
   ]
 }
