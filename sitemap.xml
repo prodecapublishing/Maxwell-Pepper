@@ -109,12 +109,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://prodecapublishing.com/books/act-vocabulary.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://prodecapublishing.com/books/applied-jewelry-professional.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -302,31 +296,55 @@
   </url>
   <url>
     <loc>https://prodecapublishing.com/practice/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prodecapublishing.com/practice/fs-ps-surveying/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prodecapublishing.com/practice/part-107/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prodecapublishing.com/practice/series-65/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prodecapublishing.com/practice/series-66/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/practice/epa-608/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/practice/pesticide-applicator/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/practice/parapro/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prodecapublishing.com/practice/locksmith-crl/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -370,10 +388,6 @@
   </url>
   <url>
     <loc>https://prodecapublishing.com/app/</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://prodecapublishing.com/app/act-vocabulary/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
