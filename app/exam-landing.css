@@ -105,6 +105,7 @@ body.exam-landing .exam-hero .lede {
   line-height: 1.6;
 }
 body.exam-landing .hero-note { margin: 12px 0 0; font-size: 0.85rem; color: #3d4f5c; font-weight: 600; }
+body.exam-landing .hero-note a { color: #65480f; font-weight: 700; }
 
 body.exam-landing .exam-guide {
   background: #fff;
