@@ -353,6 +353,17 @@
       "amazon": "https://www.amazon.com/dp/B0HX2PS1V2",
       "app": "/app/hvac-certification-study-guide/",
       "bookPage": "/books/hvac-certification-study-guide.html"
+    },
+    {
+      "id": "home-inspector-exam-study-guide",
+      "title": "Home Inspector",
+      "fullName": "Home Inspector Licensing Exam Prep",
+      "group": "trades",
+      "category": "Trades & specialties",
+      "issuer": "Home inspector licensing exam",
+      "bookTitle": "Home Inspector Exam Study Guide",
+      "app": "/app/home-inspector-exam-study-guide/",
+      "bookPage": "/books/home-inspector-exam-study-guide.html"
     }
   ]
 }
