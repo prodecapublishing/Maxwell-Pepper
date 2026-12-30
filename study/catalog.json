@@ -22,7 +22,9 @@
       "category": "Finance & securities",
       "issuer": "NASAA (administered by FINRA)",
       "bookTitle": "Series 63 Exam Study Guide: Neither a Borrower nor a Lender",
-      "app": "/app/series-63/"
+      "amazon": "https://www.amazon.com/dp/B0HVYJW2VX",
+      "app": "/app/series-63/",
+      "bookPage": "/books/series-63.html"
     },
     {
       "id": "series-65",
