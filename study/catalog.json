@@ -367,6 +367,17 @@
       "amazon": "https://www.amazon.com/dp/B0HY8FZJGY",
       "app": "/app/home-inspector-exam-study-guide/",
       "bookPage": "/books/home-inspector-exam-study-guide.html"
+    },
+    {
+      "id": "respiratory-therapist-exam-study-guide",
+      "title": "Respiratory Therapist",
+      "fullName": "Respiratory Therapy Licensing Exam Prep",
+      "group": "healthcare",
+      "category": "Healthcare",
+      "issuer": "Respiratory therapy licensing exam",
+      "bookTitle": "Respiratory Therapist Exam Study Guide",
+      "app": "/app/respiratory-therapist-exam-study-guide/",
+      "bookPage": "/books/respiratory-therapist-exam-study-guide.html"
     }
   ]
 }
